@@ -5,7 +5,9 @@ Ans -
 from datetime import datetime
 
 def calculate_duration(age, unit):
+    
     # Get the current date and time
+    
     now = datetime.now()
 
     # Calculate the birth date based on the age provided
