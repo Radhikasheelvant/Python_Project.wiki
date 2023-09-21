@@ -50,4 +50,5 @@ def main():
     print(f"The person has lived for approximately {duration} {unit}.")
 
 if __name__ == "__main__":
+    
     main()
