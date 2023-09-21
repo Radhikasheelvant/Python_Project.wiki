@@ -36,6 +36,7 @@ def calculate_duration(age, unit):
         return duration.total_seconds()
 
 def main():
+    
     # Get the age of the person from the user
     age = int(input("Enter the age of the person: "))
 
