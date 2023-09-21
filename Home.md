@@ -3,12 +3,10 @@ The objective of the project is to calculate the duration of how long a person l
 Ans - 
 
 from datetime import datetime
-
 def calculate_duration(age, unit):
     now = datetime.now()
     birth_date = now.replace(year=now.year - age)
     duration = now - birth_date
-
     if unit == "months" or unit == "mon":
         return duration.days // 30
     elif unit == "weeks" or unit == "w":
@@ -21,14 +19,10 @@ def calculate_duration(age, unit):
         return duration.total_seconds() // 60
     elif unit == "seconds" or unit == "s":
         return duration.total_seconds()
-
 def main():
     age = int(input("Enter the age of the person: "))
     unit = input("Enter the desired time unit (months/weeks/days/hours/minutes/seconds): ")
-
     duration = calculate_duration(age, unit)
-
     print(f"The person has lived for approximately {duration} {unit}.")
-
 if __name__ == "__main__":
     main()
